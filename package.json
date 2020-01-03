@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon server",
-    "build": "webpack -w"
+    "start": "node init && nodemon server",
+    "build": "node init && webpack -w"
   },
   "repository": {
     "type": "git",
